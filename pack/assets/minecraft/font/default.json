@@ -1,0 +1,17 @@
+{
+    "providers": [
+        {
+            "type": "reference",
+            "id": "custom_escape:custom_font"
+        },
+        {
+            "type": "bitmap",
+            "file": "minecraft:font/logo.png",
+            "ascent": 0,
+            "height": 80,
+            "chars": [
+                "\u038C"
+            ]
+        }
+    ]
+}
